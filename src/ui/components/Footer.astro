@@ -1,0 +1,24 @@
+---
+import { Typo } from "./ui/typo";
+---
+
+<footer
+  class="border-t border-t-border py-8 flex flex-col md:flex-row lg:flex-row gap-4 items-center justify-between"
+>
+  <a
+    href="#top"
+    class="inline-flex gap-1 items-center text-sm text-muted-foreground"
+  >
+    <img src="/avatar.webp" alt="Avatar" class="size-8" />
+    <Typo variant="subtle">Volver Arriba</Typo>
+    <span class="icon-[lucide--arrow-up] animate-bounce size-4"></span>
+  </a>
+  <Typo variant="subtle" className="inline-flex gap-1 items-center">
+    <span>Hecho con</span>
+    <span class="icon-[fluent-emoji--smiling-face-with-hearts] size-4"></span>
+    <span>y</span>
+    <span class="icon-[fluent-emoji--hot-beverage] size-4"></span>
+    <span>por</span>
+    <span>@killobalco</span>
+  </Typo>
+</footer>

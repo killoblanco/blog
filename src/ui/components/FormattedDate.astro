@@ -1,0 +1,26 @@
+---
+import { Typo } from "./ui/typo";
+
+interface Props {
+  date: Date;
+  postId: string;
+}
+
+const { date, postId } = Astro.props;
+---
+
+<div
+  class="inline-flex gap-1.5 items-center"
+  transition:name={`post-time-${postId}`}
+>
+  <span class="icon-[lucide--calendar-1] size-4"></span>
+  <Typo variant="subtle" as="time" datetime={date.toISOString()}>
+    {
+      date.toLocaleDateString("es-CO", {
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+      })
+    }
+  </Typo>
+</div>

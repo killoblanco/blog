@@ -1,0 +1,22 @@
+---
+import { cn } from "@/lib/utils";
+import { buttonVariants } from "./ui/button";
+---
+
+<header>
+  <nav>
+    <a
+      href="/"
+      class={cn(
+        buttonVariants({ variant: "ghost" }),
+        "text-foreground z-10 p-2",
+      )}
+    >
+      <img
+        src="/avatar.webp"
+        alt="avatar"
+        class="size-5 aspect-square pointer-events-none"
+      />
+    </a>
+  </nav>
+</header>
