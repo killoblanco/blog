@@ -1,0 +1,56 @@
+---
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+import FormattedDate from "@/ui/components/FormattedDate.astro";
+import { Typo } from "./ui/typo";
+import {
+  Card,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "./ui/card";
+
+type Props = CollectionEntry<"blog">;
+
+const post = Astro.props;
+---
+
+<Card>
+  <CardHeader>
+    <!-- <CardHeader className="flex items-center gap-4"> -->
+    <!-- <div class="flex-1"> -->
+    <CardTitle>
+      <a href={`/b/${post.id}`} transition:name={`post-title-${post.id}`}>
+        {post.data.title}
+      </a>
+    </CardTitle>
+    <CardDescription>{post.data.description}</CardDescription>
+    <!-- </div> -->
+    <!-- {
+      post.data.heroImage && (
+        <Image
+          class="rounded-lg w-80"
+          width={1020}
+          height={510}
+          src={post.data.heroImage}
+          alt={`Hero image for ${post.data.title}`}
+          transition:name={`post-hero-img-${post.id}`}
+        />
+      )
+    } -->
+  </CardHeader>
+  <CardFooter className="justify-between">
+    <FormattedDate date={post.data.pubDate} postId={post.id} />
+    <Typo
+      variant="small"
+      as="a"
+      href={`/b/${post.id}`}
+      className="inline-flex gap-1.5 items-center group"
+    >
+      Leer entrada
+      <span class="icon-[lucide--arrow-up] group-hover:animate-bounce rotate-90"
+      ></span>
+    </Typo>
+  </CardFooter>
+</Card>
