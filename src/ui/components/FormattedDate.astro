@@ -14,7 +14,7 @@ const { date, postId } = Astro.props;
   transition:name={`post-time-${postId}`}
 >
   <span class="icon-[lucide--calendar-1] size-4"></span>
-  <Typo variant="subtle" as="time" datetime={date.toISOString()}>
+  <Typo variant="subtle" as="time" dateTime={date.toISOString()}>
     {
       date.toLocaleDateString("es-CO", {
         year: "numeric",
