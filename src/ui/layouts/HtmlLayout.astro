@@ -1,0 +1,22 @@
+---
+import "@/ui/styles/global.css";
+import "@fontsource-variable/plus-jakarta-sans";
+import BaseHead from "@/ui/components/BaseHead.astro";
+import { ClientRouter } from "astro:transitions";
+---
+
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <BaseHead title="" description="" />
+    <ClientRouter />
+  </head>
+  <body>
+    <main
+      class="container mx-auto py-8 space-y-32 px-4 max-w-5xl min-h-dvh"
+      id="top"
+    >
+      <slot />
+    </main>
+  </body>
+</html>
