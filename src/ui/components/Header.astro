@@ -1,24 +1,39 @@
 ---
 import { cn } from "@/lib/utils";
 import { ModeToggle } from "@/ui/components/ModeToggle";
+import { NewspaperIcon } from "lucide-react";
 import { buttonVariants } from "./ui/button";
+
+const isIndex = Astro.url.pathname === "/";
 ---
 
 <header>
   <nav class="flex items-center justify-between">
-    <a
-      href="/"
-      class={cn(
-        buttonVariants({ variant: "ghost" }),
-        "text-foreground z-10 p-2",
-      )}
-    >
-      <img
-        src="/avatar.webp"
-        alt="avatar"
-        class="size-5 aspect-square pointer-events-none"
-      />
-    </a>
+    <div class="flex items-center gap-2">
+      <a
+        href="//kamilo.dev"
+        class={cn(buttonVariants({ variant: "ghost", size: "sm" }))}
+      >
+        <img
+          src="/avatar.webp"
+          alt="avatar"
+          class="size-5 aspect-square pointer-events-none"
+        />
+        Kamilo.dev
+      </a>
+      <a
+        href="/"
+        class={cn(
+          buttonVariants({
+            variant: isIndex ? "default" : "ghost",
+            size: "sm",
+          }),
+        )}
+      >
+        <NewspaperIcon />
+        Portada
+      </a>
+    </div>
     <ModeToggle client:load />
   </nav>
 </header>
