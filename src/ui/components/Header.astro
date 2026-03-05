@@ -1,10 +1,11 @@
 ---
 import { cn } from "@/lib/utils";
+import { ModeToggle } from "@/ui/components/ModeToggle";
 import { buttonVariants } from "./ui/button";
 ---
 
 <header>
-  <nav>
+  <nav class="flex items-center justify-between">
     <a
       href="/"
       class={cn(
@@ -18,5 +19,6 @@ import { buttonVariants } from "./ui/button";
         class="size-5 aspect-square pointer-events-none"
       />
     </a>
+    <ModeToggle client:load />
   </nav>
 </header>
