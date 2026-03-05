@@ -5,7 +5,16 @@ import BaseHead from "@/ui/components/BaseHead.astro";
 import { ClientRouter } from "astro:transitions";
 ---
 
-<!doctype html>
+<script is:inline>
+  document.addEventListener("astro:after-swap", () => {
+    const isDark = localStorage.theme === "dark";
+    document.documentElement.classList[isDark ? "add" : "remove"]("dark");
+  });
+
+  const isDark = localStorage.theme === "dark";
+  document.documentElement.classList[isDark ? "add" : "remove"]("dark");
+</script>
+
 <html lang="es-CO">
   <head>
     <BaseHead title="" description="" />
