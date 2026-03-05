@@ -8,11 +8,19 @@ import { ClientRouter } from "astro:transitions";
 <script is:inline>
   document.addEventListener("astro:after-swap", () => {
     const isDark = localStorage.theme === "dark";
+    const isPaper = localStorage.theme === "theme-paper";
+
     document.documentElement.classList[isDark ? "add" : "remove"]("dark");
+    document.documentElement.classList[isPaper ? "add" : "remove"](
+      "theme-paper",
+    );
   });
 
   const isDark = localStorage.theme === "dark";
+  const isPaper = localStorage.theme === "theme-paper";
+
   document.documentElement.classList[isDark ? "add" : "remove"]("dark");
+  document.documentElement.classList[isPaper ? "add" : "remove"]("theme-paper");
 </script>
 
 <html lang="es-CO">
