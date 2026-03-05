@@ -1,7 +1,8 @@
 ---
+import { SITE_DESCRIPTION, SITE_TITLE } from "@/consts";
+import BaseHead from "@/ui/components/BaseHead.astro";
 import "@/ui/styles/global.css";
 import "@fontsource-variable/plus-jakarta-sans";
-import BaseHead from "@/ui/components/BaseHead.astro";
 import { ClientRouter } from "astro:transitions";
 ---
 
@@ -25,7 +26,7 @@ import { ClientRouter } from "astro:transitions";
 
 <html lang="es-CO">
   <head>
-    <BaseHead title="" description="" />
+    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
     <ClientRouter />
   </head>
   <body>
