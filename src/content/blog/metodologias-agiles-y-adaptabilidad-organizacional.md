@@ -8,11 +8,11 @@ public: true
 
 Las metodologías ágiles emergen como respuesta a la rigidez de los modelos tradicionales. Se fundamentan en principios de colaboración, adaptación continua y entrega incremental de valor.
 
-<cite>Hernández et al. (2019)[^1]</cite> señalan que Scrum no solo constituye un marco técnico, sino también cultural, ya que exige compromiso, disciplina y autoorganización del equipo. La división del trabajo en iteraciones cortas —denominadas sprints— facilita revisiones frecuentes y procesos sistemáticos de mejora continua.
+<cite>Hernández et al. (2019) [^1]</cite> señalan que Scrum no solo constituye un marco técnico, sino también cultural, ya que exige compromiso, disciplina y autoorganización del equipo. La división del trabajo en iteraciones cortas —denominadas sprints— facilita revisiones frecuentes y procesos sistemáticos de mejora continua.
 
-En contraste con los enfoques tradicionales, las metodologías ágiles priorizan el software funcional sobre la documentación extensa. <cite>Pressman (2010)[^2]</cite> indica que la adaptabilidad se convierte en un factor crítico en entornos empresariales altamente cambiantes.
+En contraste con los enfoques tradicionales, las metodologías ágiles priorizan el software funcional sobre la documentación extensa. <cite>Pressman (2010) [^2]</cite> indica que la adaptabilidad se convierte en un factor crítico en entornos empresariales altamente cambiantes.
 
-Asimismo, el SWEBOK (<cite>Bourque & Fairley, 2014[^3]</cite>) reconoce la importancia de prácticas iterativas e incrementales como mecanismos efectivos para gestionar incertidumbre y complejidad.
+Asimismo, el SWEBOK (<cite>Bourque & Fairley, 2014 [^3]</cite>) reconoce la importancia de prácticas iterativas e incrementales como mecanismos efectivos para gestionar incertidumbre y complejidad.
 
 En consecuencia, la adopción de metodologías ágiles representa una evolución natural de la ingeniería de software hacia modelos más flexibles, colaborativos y orientados a la generación continua de valor.
 
