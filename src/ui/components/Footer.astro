@@ -1,5 +1,7 @@
 ---
+import { RssIcon } from "lucide-react";
 import { Typo } from "./ui/typo";
+import { buttonVariants } from "./ui/button";
 ---
 
 <footer
@@ -21,4 +23,10 @@ import { Typo } from "./ui/typo";
     <span>por</span>
     <span>@killobalco</span>
   </Typo>
+  <a
+    href="/rss.xml"
+    class={buttonVariants({ variant: "ghost", size: "icon-xs" })}
+  >
+    <RssIcon />
+  </a>
 </footer>
