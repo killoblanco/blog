@@ -1,7 +1,7 @@
 ---
 title: "El trabajo colaborativo en la construcción del software"
 description: "Análisis del trabajo colaborativo, modelos tradicionales, enfoques basados en componentes y metodologías ágiles."
-heroImage: "../../assets/coworking.jpg"
+heroImage: "../../assets/blog-placeholder-2.jpg"
 pubDate: "Mar 3 2026"
 public: true
 ---
