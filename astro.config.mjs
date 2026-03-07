@@ -25,7 +25,12 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
 
-  markdown: { remarkPlugins: [remarkReadingTime, remarkMermaid] },
+  markdown: {
+    syntaxHighlight: {
+      type: "shiki",
+    },
+    remarkPlugins: [remarkReadingTime, remarkMermaid],
+  },
 
   // i18n: {
   //   locales: ["es"],
