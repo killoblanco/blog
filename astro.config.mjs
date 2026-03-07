@@ -11,7 +11,7 @@ import { remarkReadingTime } from "./plugins/remark.mjs";
 // https://astro.build/config
 export default defineConfig({
   site: "https://blog.kamilo.dev",
-  integrations: [mdx(), sitemap(), react()],
+  integrations: [mdx({ extendMarkdownConfig: true }), sitemap(), react()],
 
   adapter: cloudflare({
     platformProxy: {
