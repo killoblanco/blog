@@ -19,7 +19,7 @@ Entre los modelos tradicionales más influyentes se encuentran el **modelo en ca
 El modelo en cascada es uno de los primeros enfoques formales propuestos para la ingeniería de software. Este modelo plantea que el desarrollo del sistema debe seguir una **secuencia lineal de fases**, donde cada etapa comienza una vez finalizada la anterior.
 
 ```mermaid
-flowchart TD
+flowchart LR
 
 A[Requisitos] --> B[Diseño]
 B --> C[Implementación]
