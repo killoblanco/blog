@@ -104,6 +104,8 @@ En el contexto actual de la industria del software, caracterizado por proyectos 
 
 En síntesis, el trabajo colaborativo no constituye un complemento accesorio del desarrollo de software, sino un componente estructural que impacta directamente la calidad, la eficiencia y la sostenibilidad del proyecto. La correcta articulación entre personas, procesos y herramientas permite transformar el conocimiento colectivo en sistemas de software funcionales que responden a las necesidades de los usuarios y de las organizaciones.
 
+---
+
 [^1]: Pressman, R. S. (2010). _Ingeniería del software: Un enfoque práctico_ (7ª ed.). McGraw-Hill.
 
 [^2]: Sommerville, I. (2005). _Ingeniería de software_ (7ª ed.). Addison-Wesley.
