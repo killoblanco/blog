@@ -31,6 +31,8 @@ export function ModeToggle() {
     document.documentElement.classList[isPaper ? "add" : "remove"](
       "theme-paper",
     );
+
+    window.dispatchEvent(new CustomEvent("theme-change"));
   }, [theme]);
 
   const toggleTheme = () => {
