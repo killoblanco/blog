@@ -265,11 +265,11 @@
     @apply bg-background text-foreground;
   }
 }
-/* 
+
 pre.mermaid {
   all: unset;
   display: flex;
   justify-content: center;
   background: transparent;
   text-align: center;
-} */
+}
