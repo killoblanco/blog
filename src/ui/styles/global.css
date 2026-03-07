@@ -229,7 +229,43 @@
     @apply border-border outline-ring/50;
     @apply scroll-smooth transition-all font-sans;
   }
+
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .prose :where(pre.mermaid) {
+    background: color-mix(in oklch, var(--card) 92%, var(--background));
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    color: var(--foreground);
+    margin-block: 2rem;
+    overflow-x: auto;
+    padding: 1.25rem;
+    white-space: pre-wrap;
+  }
+
+  .prose :where(pre.mermaid[data-processed="true"]) {
+    background: transparent;
+    border: 0;
+    padding: 0;
+  }
+
+  .prose :where(pre.mermaid svg) {
+    display: block;
+    height: auto;
+    margin-inline: auto;
+    max-width: 100%;
+  }
+
+  .prose
+    :where(
+      pre.mermaid[data-processed="true"] .label,
+      pre.mermaid[data-processed="true"] text,
+      pre.mermaid[data-processed="true"] foreignObject
+    ) {
+    font-family: "Plus Jakarta Sans Variable", sans-serif;
   }
 }
