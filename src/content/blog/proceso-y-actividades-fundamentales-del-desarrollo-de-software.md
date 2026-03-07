@@ -108,6 +108,8 @@ Como consecuencia de este contexto, surgió la **ingeniería de software** como 
 
 En la actualidad, los modelos de desarrollo continúan evolucionando, integrando enfoques iterativos, ágiles y basados en componentes que buscan responder a los desafíos de un entorno tecnológico cada vez más dinámico y cambiante.
 
+---
+
 [^1]: Sommerville, I. (2005). _Ingeniería de software_ (7ª ed.). Addison-Wesley.
 
 [^2]: Pressman, R. S. (2010). _Ingeniería del software: Un enfoque práctico_ (7ª ed.). McGraw-Hill.
