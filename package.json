@@ -4,10 +4,10 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "playwright install --with-deps chromium && astro build",
     "preview": "astro build && wrangler dev",
     "astro": "astro",
-    "deploy": "astro build && wrangler deploy",
+    "deploy": "playwright install --with-deps chromium && astro build && wrangler deploy",
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
