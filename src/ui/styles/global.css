@@ -225,37 +225,33 @@
 }
 
 @layer components {
-  .prose :where(pre.mermaid) {
+  .prose :where(.mermaid-diagram) {
     background: color-mix(in oklch, var(--card) 92%, var(--background));
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
     color: var(--foreground);
     margin-block: 2rem;
-    overflow-x: auto;
     padding: 1.25rem;
-    white-space: pre-wrap;
   }
 
-  .prose :where(pre.mermaid[data-processed="true"]) {
-    background: transparent;
-    border: 0;
-    padding: 0;
-  }
-
-  .prose :where(pre.mermaid svg) {
+  .prose :where(.mermaid-diagram__image) {
     display: block;
     height: auto;
     margin-inline: auto;
     max-width: 100%;
+    width: 100%;
   }
 
-  .prose
-    :where(
-      pre.mermaid[data-processed="true"] .label,
-      pre.mermaid[data-processed="true"] text,
-      pre.mermaid[data-processed="true"] foreignObject
-    ) {
-    font-family: "Plus Jakarta Sans Variable", sans-serif;
+  .prose :where(.mermaid-diagram__image--dark) {
+    display: none;
+  }
+
+  .dark .prose :where(.mermaid-diagram__image--light) {
+    display: none;
+  }
+
+  .dark .prose :where(.mermaid-diagram__image--dark) {
+    display: block;
   }
 }
 
