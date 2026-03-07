@@ -4,10 +4,10 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "playwright install chromium && astro build",
+    "build": "astro build",
     "preview": "astro build && wrangler dev",
     "astro": "astro",
-    "deploy": "playwright install chromium && astro build && wrangler deploy",
+    "deploy": "astro build && wrangler deploy",
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
@@ -23,8 +23,7 @@
     "clsx": "^2.1.1",
     "lucide-react": "^0.576.0",
     "mdast-util-to-string": "4.0.0",
-    "mermaid-isomorphic": "^3.1.0",
-    "playwright": "^1.58.2",
+    "mermaid": "^11.6.0",
     "radix-ui": "^1.4.3",
     "react": "19.2.4",
     "react-dom": "19.2.4",
