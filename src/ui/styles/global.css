@@ -224,17 +224,6 @@
   --tw-prose-invert-td-borders: color-mix(in oklch, var(--border) 30%, white);
 }
 
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-    @apply scroll-smooth transition-all font-sans;
-  }
-
-  body {
-    @apply bg-background text-foreground;
-  }
-}
-
 @layer components {
   .prose :where(pre.mermaid) {
     background: color-mix(in oklch, var(--card) 92%, var(--background));
@@ -267,5 +256,16 @@
       pre.mermaid[data-processed="true"] foreignObject
     ) {
     font-family: "Plus Jakarta Sans Variable", sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    @apply scroll-smooth transition-all font-sans;
+  }
+
+  body {
+    @apply bg-background text-foreground;
   }
 }
