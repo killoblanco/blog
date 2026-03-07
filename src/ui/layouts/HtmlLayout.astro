@@ -22,6 +22,12 @@ import { ClientRouter } from "astro:transitions";
 
   document.documentElement.classList[isDark ? "add" : "remove"]("dark");
   document.documentElement.classList[isPaper ? "add" : "remove"]("theme-paper");
+
+  document.documentElement.dataset.theme = isDark
+    ? "dark"
+    : isPaper
+      ? "theme-paper"
+      : "light";
 </script>
 
 <html lang="es-CO">

@@ -32,6 +32,8 @@ export function ModeToggle() {
       "theme-paper",
     );
 
+    document.documentElement.dataset.theme = theme;
+
     window.dispatchEvent(new CustomEvent("theme-change"));
   }, [theme]);
 

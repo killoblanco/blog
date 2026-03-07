@@ -224,37 +224,6 @@
   --tw-prose-invert-td-borders: color-mix(in oklch, var(--border) 30%, white);
 }
 
-/* @layer components {
-  .prose :where(.mermaid-diagram) {
-    background: color-mix(in oklch, var(--card) 92%, var(--background));
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    color: var(--foreground);
-    margin-block: 2rem;
-    padding: 1.25rem;
-  }
-
-  .prose :where(.mermaid-diagram__image) {
-    display: block;
-    height: auto;
-    margin-inline: auto;
-    max-width: 100%;
-    width: 100%;
-  }
-
-  .prose :where(.mermaid-diagram__image--dark) {
-    display: none;
-  }
-
-  .dark .prose :where(.mermaid-diagram__image--light) {
-    display: none;
-  }
-
-  .dark .prose :where(.mermaid-diagram__image--dark) {
-    display: block;
-  }
-} */
-
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -266,10 +235,40 @@
   }
 }
 
-pre.mermaid {
+/* pre.mermaid {
   all: unset;
   display: flex;
   justify-content: center;
   background: transparent;
   text-align: center;
 }
+
+.prose :where(pre.mermaid-diagram) {
+  background: color-mix(in oklch, var(--card) 92%, var(--background));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  color: var(--foreground);
+  margin-block: 2rem;
+  padding: 1.25rem;
+}
+
+.prose :where(pre.mermaid-diagram__image) {
+  display: block;
+  height: auto;
+  margin-inline: auto;
+  max-width: 100%;
+  width: 100%;
+}
+
+.prose :where(pre.mermaid-diagram__image--dark) {
+  display: none;
+}
+
+.dark .prose :where(pre.mermaid-diagram__image--light) {
+  display: none;
+}
+
+.dark .prose :where(pre.mermaid-diagram__image--dark) {
+  display: block;
+} */
