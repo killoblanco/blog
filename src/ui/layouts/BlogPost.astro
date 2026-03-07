@@ -55,3 +55,49 @@ const {
   </article>
   <Footer />
 </HtmlLayout>
+
+<script>
+  import mermaid from "mermaid";
+
+  function getTheme() {
+    return document.documentElement.classList.contains("dark")
+      ? "dark"
+      : "default";
+  }
+
+  function storeSource() {
+    document.querySelectorAll("pre.mermaid").forEach((el) => {
+      if (!el.getAttribute("data-mermaid-source")) {
+        el.setAttribute("data-mermaid-source", el.textContent || "");
+      }
+    });
+  }
+
+  async function renderMermaid() {
+    storeSource();
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: getTheme(),
+      fontFamily: "Plus Jakarta Sans Variable, Arial, sans-serif",
+    });
+    await mermaid.run({ querySelector: "pre.mermaid" });
+  }
+
+  renderMermaid();
+
+  document.addEventListener("astro:after-swap", () => renderMermaid());
+  window.addEventListener("theme-change", async () => {
+    document
+      .querySelectorAll("pre.mermaid[data-mermaid-source]")
+      .forEach((el) => {
+        el.removeAttribute("data-processed");
+        el.innerHTML = el.getAttribute("data-mermaid-source") || "";
+      });
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: getTheme(),
+      fontFamily: "Plus Jakarta Sans Variable, Arial, sans-serif",
+    });
+    await mermaid.run({ querySelector: "pre.mermaid" });
+  });
+</script>
